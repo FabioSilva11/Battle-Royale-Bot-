@@ -1,0 +1,31 @@
+# Segredos e configuração local — nunca versionar
+.env
+.env.*
+!.env.example
+
+# Estado do jogo e dados de usuários (contém IDs/nomes/saldos)
+usuarios.json
+usuarios.json.*
+*.usuarios.json
+
+# Backups e arquivos temporários de persistência
+*.bak
+*.backup
+*~
+backups/
+backup/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Ambientes virtuais e ferramentas locais
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store

@@ -1,0 +1,4 @@
+# Dependência de runtime do bot (Telegram).
+# Sem SDK de pagamentos: o escopo atual é moeda virtual, sem dinheiro real
+# (ver PAGAMENTOS_SEGURANCA.md). Não adicione credenciais neste arquivo.
+pyTelegramBotAPI>=4.14,<5
